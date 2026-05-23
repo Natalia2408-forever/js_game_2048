@@ -223,9 +223,10 @@ class Game {
     this.status = 'start';
     this.hasStarted = false;
 
+    this.start();
+
     return this.getState();
   }
 }
 
 export default Game;
-/* module.exports = Game; */
